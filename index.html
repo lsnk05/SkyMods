@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111311">
+  <meta name="description" content="Explore Global Ground Relief XP (GGR) by SkyMods for X-Plane 12. Discover 3D terrain, vegetation across five biomes, seasonal crops and natural soundscapes.">
+  <meta name="author" content="SkyMods">
+  <title>Global Ground Relief XP (GGR) — SkyMods | X-Plane 12</title>
+  <link rel="icon" href="mark.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/bush.webp" as="image">
+  <link rel="stylesheet" href="style.css">
+  <script src="assets/atlas.js" defer></script>
+  <script src="assets/music.js" defer></script>
+  <script src="assets/parallax.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3.7v16.6L20 12Z" fill="currentColor" stroke-linejoin="round"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14M16 5v14" stroke-width="3"/></symbol>
+  <symbol id="again" viewBox="0 0 24 24"><path d="M4 5v6h6M4.5 10a8 8 0 1 1 .5 6"/></symbol>
+  <symbol id="expand" viewBox="0 0 24 24"><path d="M14 4h6v6M10 20H4v-6M4 10V4h6m10 10v6h-6"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+</svg>
+<a href="#features" class="skip">Skip to features</a>
+<header>
+  <div class="wrap topbar">
+    <a class="brand" href="#overview" aria-label="SkyMods — Global Ground Relief XP home"><img src="mark.svg" alt="">SkyMods</a>
+    <nav id="nav" aria-label="Main">
+      <a href="#overview" aria-current="location">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#biomes">Biomes</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="setup-link" href="#installation">Installation <svg class="ne"><use href="#arrow"/></svg></a>
+    <button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<main>
+  <section id="overview" class="hero" aria-label="Overview" aria-roledescription="carousel">
+    <div class="landscape" aria-hidden="true">
+      <div class="scene active plane"><img src="assets/bush.webp" alt="" fetchpriority="high"></div>
+    </div>
+    <div class="wrap hero-inner">
+      <div class="intro">
+        <p class="eyebrow">GGR / Scenery for X-Plane 12</p>
+        <h1>Global <br>Ground <br><em>Relief</em> XP</h1>
+        <p class="intro-text">Explore 3D terrain, regional vegetation and natural soundscapes on every low pass.</p>
+        <div class="actions">
+          <button class="primary" data-video><svg><use href="#play"/></svg>Watch trailer<span>02:11</span></button>
+          <button class="ambient" id="music" aria-pressed="false" aria-label="Play Coming Home" title="Coming Home"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sound-label">Sound off</span></button>
+        </div>
+      </div>
+      <div class="bottom">
+        <a href="#features" class="scroll mono"><svg class="down"><use href="#arrow"/></svg>Scroll to explore</a>
+        <div class="controls">
+          <button class="round prev" aria-label="Previous scene"><svg class="left"><use href="#arrow"/></svg></button>
+          <div class="thumbs" role="group" aria-label="Scenery previews"></div>
+          <button class="round next" aria-label="Next scene"><svg><use href="#arrow"/></svg></button>
+          <span id="scene-name" aria-live="polite" class="sr"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="features" class="paper block">
+    <div class="wrap">
+      <div class="section-title">
+        <div><p class="eyebrow">Features</p><h2>At ground level</h2></div>
+        <p>On short final, a grass strip comes into focus. After touchdown, you can pick out the wheel ruts, loose stones and individual blades of grass.</p>
+      </div>
+      <div class="showcase">
+        <figure class="feature-shot">
+          <img src="assets/landing.webp" loading="lazy" alt="A light aircraft on rippled sand among clumps of dry grass">
+          <video muted playsinline preload="none" aria-hidden="true"></video>
+          <figcaption class="mono"><span>01 / 06</span><span>Desert surface</span></figcaption>
+          <button class="round film" aria-label="Play scene"><svg><use href="#play"/></svg></button>
+        </figure>
+        <div class="feature-list">
+          <details open data-photo="landing" data-caption="Desert surface" data-alt="A light aircraft on rippled sand among clumps of dry grass">
+            <summary><span>01</span>3D ground relief<svg><use href="#plus"/></svg></summary>
+            <p>GGR builds a textured surface around the camera. Gravel tracks, puddles and patches of moss break up the ground. Wind ripples trace beaches and dunes. Optional landing gear physics lets supported aircraft respond to uneven terrain.</p>
+          </details>
+          <details data-photo="canopy" data-caption="Island canopy" data-alt="Palms rising above the canopy at sunset">
+            <summary><span>02</span>Local vegetation<svg><use href="#plus"/></svg></summary>
+            <p>Climate, elevation and available imagery guide what grows where. Look beneath the canopy for ferns, fallen trunks, mushroom-covered stumps and 3D-scanned rocks. The tree cover thins as you climb into the mountains.</p>
+          </details>
+          <details data-photo="field" data-caption="Summer crops" data-alt="Rows of tall crops bordering an airfield">
+            <summary><span>03</span>Seasonal farmland<svg><use href="#plus"/></svg></summary>
+            <p>With compatible aerial imagery, GGR identifies likely fields and follows their boundaries. Wheat and corn sprout, mature and disappear after harvest according to the simulator date and the local growing season.</p>
+          </details>
+          <details data-photo="thunder" data-caption="Winter ground cover" data-alt="Snow settling on a forest floor, followed by storm clouds over a hillside">
+            <summary><span>04</span>Snow and storms<svg><use href="#plus"/></svg></summary>
+            <p>Snow settles in patches across the terrain, plants and rocks, filling in as cover deepens. Rolling thunder follows stormy weather. The optional Storm Flashes module lights up clouds in warmer thunderstorms.</p>
+          </details>
+          <details data-photo="island" data-caption="Coastal ambience" data-alt="Palm fronds above a tropical coastline at sunset">
+            <summary><span>05</span>Nature sounds<svg><use href="#plus"/></svg></summary>
+            <p>Hear the dawn chorus, insects in tall grass and waves near shore. A library of 141 recordings responds to time of day, season, weather and your surroundings. Balance six sound groups with the in-sim mixer.</p>
+            <div class="clips"><button data-clip="fields" aria-pressed="false">Meadow</button><button data-clip="shore" aria-pressed="false">Surf</button><button data-clip="storm" aria-pressed="false">Thunder</button></div>
+          </details>
+          <details data-photo="acacia" data-caption="Savanna detail" data-alt="Acacias and stones appearing on the savanna with vegetation enabled">
+            <summary><span>06</span>Live controls<svg><use href="#plus"/></svg></summary>
+            <p>Adjust draw distance from 10 to 1,000 metres and switch between Low and High textures, with detail up to 4K. Predictive caching prepares the ground ahead. Large trees stream separately, with distance-based detail and soft transitions.</p>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="biomes" class="block">
+    <div class="wrap">
+      <div class="section-title">
+        <div><p class="eyebrow">Interactive atlas</p><h2>Five biomes</h2></div>
+        <p>Pick a landscape to see its range and hear a field recording from the mod.</p>
+      </div>
+      <div class="selector" role="group" aria-label="Choose a biome">
+        <button data-zone="1" aria-pressed="true">Savanna</button>
+        <button data-zone="2" aria-pressed="false">Temperate &amp; taiga</button>
+        <button data-zone="3" aria-pressed="false">Mediterranean</button>
+        <button data-zone="4" aria-pressed="false">Desert</button>
+        <button data-zone="5" aria-pressed="false">Tropics</button>
+      </div>
+      <div class="atlas">
+        <figure>
+          <div class="map"><canvas width="1440" height="600" aria-label="Global biome distribution" role="img"></canvas></div>
+          <figcaption class="mono">GGR climate atlas <span>Simplified coverage</span></figcaption>
+        </figure>
+        <div class="region">
+          <div aria-live="polite"><h3>Savanna</h3><p></p></div>
+          <button class="ambient" data-clip="savanna" aria-pressed="false"><span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sound-label">Listen to savanna</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="gallery" class="block">
+    <div class="wrap">
+      <div class="section-title"><div><p class="eyebrow">Captured in X-Plane 12</p><h2>In the sim</h2></div><button data-video class="text-btn"><svg><use href="#play"/></svg>Watch trailer</button></div>
+      <div class="mosaic" aria-label="Screenshot gallery"></div>
+    </div>
+  </section>
+  <section id="installation" class="paper block">
+    <div class="wrap">
+      <div class="section-title">
+        <div><p class="eyebrow">Installation · V61</p><h2>Before you fly</h2></div>
+        <p>Start X-Plane 12 at least once, then close it. Extract the full GGR package outside the simulator folder.</p>
+      </div>
+      <div class="specs">
+        <div><span class="mono">Simulator</span>X-Plane 12</div>
+        <div><span class="mono">Platform</span>Windows 64-bit</div>
+        <div><span class="mono">Free space on sim drive</span>8 GB + cache</div>
+        <div><span class="mono">Base scenery</span>Default or ortho</div>
+      </div>
+      <div class="setup">
+        <div class="setup-tabs" role="group" aria-label="Installation method">
+          <button aria-pressed="true" data-method="auto">Installer</button><button aria-pressed="false" data-method="manual">Manual</button>
+        </div>
+        <ol id="auto">
+          <li>Keep the extracted folders together. Run <code>Setup.exe</code> and select <code>X-Plane.exe</code> in your simulator folder.</li>
+          <li>Choose install or update. Leave Storm Flashes off unless your simulator build is supported. Use the installer’s verification option to check the files.</li>
+          <li>Launch a flight and open <strong>Plugins → Global Ground Relief</strong> to set draw distance, texture quality and audio levels.</li>
+        </ol>
+        <ol id="manual" hidden>
+          <li>Back up <code>Custom Scenery/scenery_packs.ini</code> and move any earlier GGR folders outside X-Plane. From the package’s <code>X-Plane 12</code> folder, copy <code>Resources/plugins/Global Ground Relief</code> and <code>Custom Scenery/zzz Global Ground Relief Mesh</code> into the matching folders in your X-Plane directory.</li>
+          <li>Keep a single active entry at the bottom of <code>Custom Scenery/scenery_packs.ini</code> for the mesh.<code class="command">SCENERY_PACK Custom Scenery/zzz Global Ground Relief Mesh/</code></li>
+          <li>Start X-Plane and open <strong>Plugins → Global Ground Relief</strong>. If you want Storm Flashes, follow the separate manual instructions for your exact simulator build.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+  <section id="faq" class="paper">
+    <div class="wrap questions">
+      <div><p class="eyebrow">Flight notes</p><h2>FAQ</h2></div>
+      <div>
+        <details>
+          <summary>Do I need satellite imagery?<svg><use href="#plus"/></svg></summary>
+          <p>No. GGR works with X-Plane’s default Global Scenery. Install the region you plan to fly in. Compatible Ortho4XP tiles or mounted X-Plane Map Enhancement scenery add imagery for local surface analysis and seasonal field detection.</p>
+        </details>
+        <details>
+          <summary>Where should I look for the relief?<svg><use href="#plus"/></svg></summary>
+          <p>Try a low pass over a meadow or a sandy coast. The detailed surface streams in near your camera. On the first pass, stones may appear before the plants. For a clear view, head beyond the runway and apron. If you see only stones, check vegetation and draw distance in the plugin menu, then verify your scenery order and active base mesh.</p>
+        </details>
+        <details>
+          <summary>Can I run terrain and vegetation separately?<svg><use href="#plus"/></svg></summary>
+          <p>Yes. Switch ground relief, vegetation, gear physics and nature sounds on or off in the plugin menu. For a lighter graphics load, try the Low texture preset and reduce draw distance during your flight.</p>
+        </details>
+        <details>
+          <summary>What does Storm Flashes require?<svg><use href="#plus"/></svg></summary>
+          <p>This optional module requires Vulkan, FlyWithLua NG+ and a matching simulator build. The manual package includes shader variants for 12.4.4 and 12.4.5 beta 1. Check the bundled instructions before installing. It changes cloud shaders and may patch the simulator executable. Back up the original files first. Flashes stop at 3°C and resume at 6°C.</p>
+        </details>
+        <details>
+          <summary>What else do I need for installation?<svg><use href="#plus"/></svg></summary>
+          <p>Use a writable X-Plane folder, .NET Framework 4.8 and Windows tar.exe. Python and DSFTool are bundled. Allow space for the extracted package as well as the installed copy and its growing cache.</p>
+        </details>
+        <details>
+          <summary>How do I update or remove GGR?<svg><use href="#plus"/></svg></summary>
+          <p>Close X-Plane. Run Setup from the new package and select the same simulator to update in place. Setup backs up the previous folders and scenery list, and keeps your preferences. Keep the package to verify or remove GGR later. If you installed Storm Flashes manually, remove it separately using the bundled guide.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+  <div class="outro">
+    <div class="wrap"><p class="eyebrow">Global Ground Relief XP</p><h2>Fly a little lower.</h2>
+    <button class="primary" data-video><svg><use href="#play"/></svg>Watch trailer<span>02:11</span></button></div>
+  </div>
+</main>
+<footer><div class="wrap">
+  <a class="brand" href="#overview" aria-label="SkyMods — Global Ground Relief XP home"><img src="mark.svg" alt="">SkyMods</a>
+  <p>Global Ground Relief XP (GGR) by SkyMods · Scenery for X-Plane 12</p>
+  <a href="assets/credits.txt" target="_blank" rel="noopener">Media credits</a>
+  <a href="#overview">Back to top <svg class="up"><use href="#arrow"/></svg></a>
+</div></footer>
+<dialog id="trailer" aria-label="SkyMods — Global Ground Relief XP trailer">
+  <div class="dialog-title"><span class="mono">Global Ground Relief XP / Trailer</span><button class="round" data-close aria-label="Close trailer"><svg><use href="#close"/></svg></button></div>
+  <video controls controlslist="nodownload" playsinline preload="none" poster="assets/cover-xp.webp" src="assets/trailer.mp4"></video>
+</dialog>
+<dialog id="viewer" aria-label="Screenshot viewer">
+  <div class="dialog-title"><span class="mono" aria-live="polite"></span><button class="round" data-close aria-label="Close image"><svg><use href="#close"/></svg></button></div>
+  <div class="stage"><img alt=""></div>
+  <div class="pager"><button class="round prev" aria-label="Previous screenshot"><svg class="left"><use href="#arrow"/></svg></button><span class="mono"></span><button class="round next" aria-label="Next screenshot"><svg><use href="#arrow"/></svg></button></div>
+</dialog>
+<div id="status" role="status"></div>
+</body>
+</html>

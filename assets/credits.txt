@@ -1,0 +1,17 @@
+﻿SkyMods   /   GLOBAL GROUND RELIEF XP (GGR)   /   Media credits
+
+Screenshots and trailer by SkyMods.
+Trailer music — Embark by Virtual Riot, from Stealing Fire. Edited for the trailer.
+Background music — Coming Home. Seamless edit of the track supplied by the developer.
+Interactive gallery depth estimated locally with Depth Anything V2 Small.
+Field recordings from GGR Nature Sounds (CC0), excerpts with fades and gain adjustments.
+001  savanna   African Bush  /  CHRISFOPFILMS    https://freesound.org/s/277744/    CC0
+010  taiga   Dawn chorus.wav  /  Synge101    https://freesound.org/s/611453/    CC0
+013  jungle   Amazon Forest (from 279 s)  /  jonasrocha    https://freesound.org/s/159583/    CC0
+032  arid   Sand and Wind Atmo  /  szegvari    https://freesound.org/s/574537/    CC0
+027  med   summer ambiance, cicadas, birds  /  camdenavenue    https://freesound.org/s/869616/    CC0
+097  thunder   Rolling_Distant_Thunder_In_Heavy_Rain_06  /  BlondPanda    https://freesound.org/s/778374/    CC0
+035  fields   Summer afternoon Meadow ATM birds and crickets.wav  /  DanGasior    https://freesound.org/s/414907/    CC0
+042  surf   Ocean waves crushing on the chilean shore.   /  felix.blume    https://freesound.org/s/155641/    CC0
+
+The interactive map is a simplified representation of the GGR vegetation atlas. Climate data adapted from Beck et al., 2023, Köppen–Geiger (1991–2020) https://doi.org/10.1038/s41597-023-02549-6 under CC BY 4.0 https://creativecommons.org/licenses/by/4.0/. Land boundaries provided by Natural Earth (public domain) https://www.naturalearthdata.com/.

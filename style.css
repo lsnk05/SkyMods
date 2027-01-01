@@ -157,6 +157,11 @@ code{font:400 .93em Mono,monospace;overflow-wrap:anywhere}
 .questions{border-top:1px solid var(--line);padding-block:var(--gap)}
 .questions summary{font-size:clamp(17px,1.35vw,24px)}
 .questions p{margin-left:0}
+.support-contact{margin-top:28px;display:grid;justify-items:start;gap:5px;font-size:15px}
+.support-contact a{display:inline-flex;align-items:center;gap:6px;font-size:clamp(16px,1.35vw,21px);font-weight:800;border-bottom:1px solid var(--orange)}
+.support-contact a:hover{color:#b53900}
+.support-contact svg{width:18px;height:18px;color:#c33d00}
+footer p a{display:inline-flex;margin-left:5px}
 .questions details:first-child{border-top:0}
 .questions details:first-child summary{padding-top:0}
 .outro{background:linear-gradient(90deg,#0c100fe6,#0a0f0f10 87%),url(assets/savanna.webp) center 56%/cover;padding-block:clamp(88px,10vw,170px)}
@@ -380,7 +385,7 @@ body:has(dialog[open]){overflow:hidden}
   .plane img{height:54%;bottom:15%}
   .intro .eyebrow{margin-bottom:10px}
 }
- 
+
 .mosaic button:nth-child(5) img{height:105%;top:-5%}
 #viewer img[src$="farm.webp"]{clip-path:inset(3% 0 0)}
 
